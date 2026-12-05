@@ -1,0 +1,5 @@
+name: cover_ab_test
+title: Cover A/B Test
+description: Make 2 cover variants per video (1080x1920) from existing host/presenter/product cutouts with PIL, log pairs in the performance tracker, and pick winners on actual numbers at the Monday weekly review.
+category: Creation
+include_in_prompt: true

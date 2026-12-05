@@ -1,0 +1,5 @@
+name: muse-video-prompts
+title: Prompt Video
+description: Tulis prompt video yang jelas dan lengkap untuk satu adegan, dengan subjek, kamera, suara, dan durasi yang konsisten.
+category: Creation
+include_in_prompt: true

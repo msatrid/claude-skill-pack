@@ -1,0 +1,5 @@
+name: muse-threejs-3d
+title: Adegan 3D Web
+description: Bangun adegan 3D di web dengan gerak, fisika, efek visual, dan partikel yang diperiksa langsung di peramban.
+category: Creation
+include_in_prompt: true

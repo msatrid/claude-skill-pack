@@ -1,0 +1,5 @@
+name: muse-blender-3d
+title: Animasi 3D Blender
+description: Rencanakan, buat model, animasikan, dan render adegan 3D dengan karakter yang konsisten di semua adegan.
+category: Creation
+include_in_prompt: true

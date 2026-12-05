@@ -1,0 +1,5 @@
+name: muse-ffmpeg-editing
+title: Olah Video dan Audio
+description: Potong, gabung, ubah ukuran, dan tambahkan suara serta teks pada video dan audio dengan hasil yang diperiksa.
+category: Creation
+include_in_prompt: true

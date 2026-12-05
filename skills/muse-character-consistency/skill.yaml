@@ -1,0 +1,5 @@
+name: muse-character-consistency
+title: Konsistensi Karakter Video
+description: Jaga karakter video tetap sama di semua adegan dengan lembar karakter, adegan acuan, dan segmen sekitar 10 detik.
+category: Creation
+include_in_prompt: true

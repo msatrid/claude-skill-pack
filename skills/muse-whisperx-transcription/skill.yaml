@@ -1,0 +1,5 @@
+name: muse-whisperx-transcription
+title: Transkrip dan Subtitle
+description: Buat transkrip berwaktu dari rekaman sendiri dan ubah jadi subtitle yang mudah dibaca di layar ponsel.
+category: Creation
+include_in_prompt: true

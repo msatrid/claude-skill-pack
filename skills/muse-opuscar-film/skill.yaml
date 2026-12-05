@@ -1,0 +1,5 @@
+name: muse-opuscar-film
+title: Film dari Kode
+description: Buat film pendek bergaya dari kode dengan storyboard, narasi, dan musik, tanpa rekaman nyata atau model video.
+category: Creation
+include_in_prompt: true
